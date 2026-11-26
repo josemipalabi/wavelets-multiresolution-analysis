@@ -5,8 +5,6 @@ Bachelor's thesis in Mathematics, **University of Valencia** (Universitat de Val
 **Author:** José Miguel Palazón Caballero
 **Supervisor:** Manuel Maestre Vera
 
-📄 [Read the thesis (PDF)](./TFG Miguel Palazón.pdf)
-
 ---
 
 ## Summary
